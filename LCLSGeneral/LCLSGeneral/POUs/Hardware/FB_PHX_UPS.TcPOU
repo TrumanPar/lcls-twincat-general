@@ -79,7 +79,7 @@ END_IF
 // Disable the UPS
 IF xDisable_SW AND NOT bBatMode THEN  // Only allow disable command if not currently on battery power
     tonDisable.IN:=TRUE;
-ELSIF NOT xDisable_SW THEN
+ELSE
     tonDisable.IN:=FALSE;
 END_IF
 
